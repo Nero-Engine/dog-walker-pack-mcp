@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/dog-walker-pack",
+  "title": "Dog Walker Pack",
+  "description": "Live UK weather for dogs and dog theft risk, plus walk prices, rules and checklists for dog walkers",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/dog-walker-pack-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://dog-walker-pack.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dog-walker-pack.nerolabs.workers.dev/mcp"
+    }
+  ]
+}

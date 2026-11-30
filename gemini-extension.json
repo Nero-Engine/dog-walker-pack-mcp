@@ -1,0 +1,12 @@
+{
+  "name": "dog-walker-pack",
+  "version": "1.0.0",
+  "description": "Dog Walker Pack",
+  "mcpServers": {
+    "dog-walker-pack": {
+      "httpUrl": "https://dog-walker-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

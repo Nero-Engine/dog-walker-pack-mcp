@@ -1,7 +1,7 @@
 {
   "name": "dog-walker-pack",
-  "version": "1.0.0",
-  "description": "Dog Walker Pack",
+  "version": "1.1.0",
+  "description": "Live UK weather for dogs and dog theft risk, plus walk prices, rules and checklists for dog walkers",
   "mcpServers": {
     "dog-walker-pack": {
       "httpUrl": "https://dog-walker-pack.nerolabs.workers.dev/mcp",

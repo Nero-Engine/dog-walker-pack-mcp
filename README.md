@@ -1,5 +1,7 @@
 # Dog Walker Pack
 
+[![Dog Walker Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/dog-walker-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/dog-walker-pack)
+
 Free tools, with live UK weather and crime lookups, that a UK dog walker's AI assistant uses: walk plans flagged for heat, frost and wind, a dog theft safety plan for the area, walk prices with weekly and monthly totals, plain words rules on council dog limits, livestock, bites, XL Bully dogs and insurance, and checklists.
 
 **Endpoint:** `https://dog-walker-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
